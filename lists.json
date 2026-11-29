@@ -1,6 +1,6 @@
 {
-  "version": "2026-11-28_11-47",
-  "generated_at": "2026-11-28T11:47:46Z",
+  "version": "2026-11-29_11-58",
+  "generated_at": "2026-11-29T11:58:01Z",
   "base_url": "https://raw.githubusercontent.com/H1rolce/tachyon-lists/main/lists",
   "categories": [
     {
@@ -467,7 +467,7 @@
       "source": "Dushnilin/tachyon-lists",
       "source_name": "Tachyon Lists",
       "default_on": false,
-      "count": 1654451,
+      "count": 1655946,
       "same_as_ip": [
         "tachyon:ru_blocked_all"
       ]
@@ -651,7 +651,7 @@
       "source": "Dushnilin/tachyon-lists",
       "source_name": "Tachyon Lists",
       "default_on": false,
-      "count": 447
+      "count": 449
     },
     {
       "id": "tachyon:openai",
@@ -690,7 +690,7 @@
       "source": "Dushnilin/tachyon-lists",
       "source_name": "Tachyon Lists",
       "default_on": false,
-      "count": 57
+      "count": 59
     },
     {
       "id": "tachyon:xai",
@@ -872,7 +872,7 @@
       "source": "Dushnilin/tachyon-lists",
       "source_name": "Tachyon Lists",
       "default_on": false,
-      "count": 181
+      "count": 182
     },
     {
       "id": "tachyon:twitch",
@@ -1044,7 +1044,7 @@
       "source": "Dushnilin/tachyon-lists",
       "source_name": "Tachyon Lists",
       "default_on": false,
-      "count": 11
+      "count": 12
     },
     {
       "id": "tachyon:tmdb_metadata",
@@ -1257,7 +1257,7 @@
       "source": "Dushnilin/tachyon-lists",
       "source_name": "Tachyon Lists",
       "default_on": false,
-      "count": 1443,
+      "count": 1444,
       "same_as_ip": [
         "tachyon:games_all"
       ]
@@ -2223,7 +2223,7 @@
       "source": "Dushnilin/tachyon-lists",
       "source_name": "Tachyon Lists",
       "default_on": false,
-      "count": 240403
+      "count": 238949
     },
     {
       "id": "tachyon:android_ads_block",
@@ -2275,7 +2275,7 @@
       "source": "Dushnilin/tachyon-lists",
       "source_name": "Tachyon Lists",
       "default_on": false,
-      "count": 73945
+      "count": 110980
     },
     {
       "id": "tachyon:phishing_malware_block",
@@ -2288,7 +2288,7 @@
       "source": "Dushnilin/tachyon-lists",
       "source_name": "Tachyon Lists",
       "default_on": false,
-      "count": 172891
+      "count": 173093
     },
     {
       "id": "tachyon:telemetry_mobile_block",
