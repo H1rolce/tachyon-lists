@@ -1,6 +1,6 @@
 {
-  "version": "2026-11-30_13-42",
-  "generated_at": "2026-11-30T13:42:50Z",
+  "version": "2026-12-03_02-19",
+  "generated_at": "2026-12-03T02:19:51Z",
   "base_url": "https://raw.githubusercontent.com/H1rolce/tachyon-lists/main/lists",
   "categories": [
     {
@@ -467,7 +467,7 @@
       "source": "Dushnilin/tachyon-lists",
       "source_name": "Tachyon Lists",
       "default_on": false,
-      "count": 1655950,
+      "count": 1655156,
       "same_as_ip": [
         "tachyon:ru_blocked_all"
       ]
@@ -1746,7 +1746,7 @@
       "source": "Dushnilin/tachyon-lists",
       "source_name": "Tachyon Lists",
       "default_on": false,
-      "count": 1459
+      "count": 1429
     },
     {
       "id": "tachyon:microsoft",
@@ -2061,7 +2061,7 @@
       "source": "Dushnilin/tachyon-lists",
       "source_name": "Tachyon Lists",
       "default_on": false,
-      "count": 3549,
+      "count": 3589,
       "same_as_ip": [
         "tachyon:doh_dot_dns"
       ]
@@ -2223,7 +2223,7 @@
       "source": "Dushnilin/tachyon-lists",
       "source_name": "Tachyon Lists",
       "default_on": false,
-      "count": 238459
+      "count": 224958
     },
     {
       "id": "tachyon:android_ads_block",
@@ -2236,7 +2236,7 @@
       "source": "Dushnilin/tachyon-lists",
       "source_name": "Tachyon Lists",
       "default_on": false,
-      "count": 44096
+      "count": 43540
     },
     {
       "id": "tachyon:win_spy",
@@ -2275,7 +2275,7 @@
       "source": "Dushnilin/tachyon-lists",
       "source_name": "Tachyon Lists",
       "default_on": false,
-      "count": 111090
+      "count": 109259
     },
     {
       "id": "tachyon:phishing_malware_block",
@@ -2288,7 +2288,7 @@
       "source": "Dushnilin/tachyon-lists",
       "source_name": "Tachyon Lists",
       "default_on": false,
-      "count": 171918
+      "count": 167215
     },
     {
       "id": "tachyon:telemetry_mobile_block",
