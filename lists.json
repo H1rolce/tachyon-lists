@@ -1,6 +1,6 @@
 {
-  "version": "2026-12-08_14-28",
-  "generated_at": "2026-12-08T14:28:43Z",
+  "version": "2026-12-09_16-46",
+  "generated_at": "2026-12-09T16:46:11Z",
   "base_url": "https://raw.githubusercontent.com/H1rolce/tachyon-lists/main/lists",
   "categories": [
     {
@@ -500,7 +500,7 @@
       "source": "Dushnilin/tachyon-lists",
       "source_name": "Tachyon Lists",
       "default_on": false,
-      "count": 1679010,
+      "count": 1682323,
       "same_as_ip": [
         "tachyon:ru_blocked_all"
       ]
@@ -2146,7 +2146,7 @@
       "source": "Dushnilin/tachyon-lists",
       "source_name": "Tachyon Lists",
       "default_on": false,
-      "count": 3579,
+      "count": 3577,
       "same_as_ip": [
         "tachyon:doh_dot_dns"
       ]
@@ -2308,7 +2308,7 @@
       "source": "Dushnilin/tachyon-lists",
       "source_name": "Tachyon Lists",
       "default_on": false,
-      "count": 219312
+      "count": 231074
     },
     {
       "id": "tachyon:android_ads_block",
@@ -2321,7 +2321,7 @@
       "source": "Dushnilin/tachyon-lists",
       "source_name": "Tachyon Lists",
       "default_on": false,
-      "count": 236765
+      "count": 240816
     },
     {
       "id": "tachyon:win_spy",
@@ -2360,7 +2360,7 @@
       "source": "Dushnilin/tachyon-lists",
       "source_name": "Tachyon Lists",
       "default_on": false,
-      "count": 111597
+      "count": 115951
     },
     {
       "id": "tachyon:phishing_malware_block",
@@ -2373,7 +2373,7 @@
       "source": "Dushnilin/tachyon-lists",
       "source_name": "Tachyon Lists",
       "default_on": false,
-      "count": 129581
+      "count": 130614
     },
     {
       "id": "tachyon:telemetry_mobile_block",
@@ -2399,7 +2399,7 @@
       "source": "Dushnilin/tachyon-lists",
       "source_name": "Tachyon Lists",
       "default_on": false,
-      "count": 65211
+      "count": 88426
     },
     {
       "id": "tachyon:oisd_big",
@@ -2412,7 +2412,7 @@
       "source": "Dushnilin/tachyon-lists",
       "source_name": "Tachyon Lists",
       "default_on": false,
-      "count": 215606
+      "count": 217326
     },
     {
       "id": "svc_tachyon_google_meet",
