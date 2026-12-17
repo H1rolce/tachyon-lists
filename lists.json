@@ -1,6 +1,6 @@
 {
-  "version": "2026-12-16_14-24",
-  "generated_at": "2026-12-16T14:24:56Z",
+  "version": "2026-12-17_09-52",
+  "generated_at": "2026-12-17T09:52:19Z",
   "base_url": "https://raw.githubusercontent.com/H1rolce/tachyon-lists/main/lists",
   "categories": [
     {
@@ -445,7 +445,7 @@
       "source": "Dushnilin/tachyon-lists",
       "source_name": "Tachyon Lists",
       "default_on": false,
-      "count": 73305
+      "count": 73347
     },
     {
       "id": "tachyon:geoblock",
@@ -458,7 +458,7 @@
       "source": "Dushnilin/tachyon-lists",
       "source_name": "Tachyon Lists",
       "default_on": false,
-      "count": 1210
+      "count": 1254
     },
     {
       "id": "tachyon:block",
@@ -500,7 +500,7 @@
       "source": "Dushnilin/tachyon-lists",
       "source_name": "Tachyon Lists",
       "default_on": false,
-      "count": 1705478,
+      "count": 1711714,
       "same_as_ip": [
         "tachyon:ru_blocked_all"
       ]
@@ -723,7 +723,7 @@
       "source": "Dushnilin/tachyon-lists",
       "source_name": "Tachyon Lists",
       "default_on": false,
-      "count": 470
+      "count": 472
     },
     {
       "id": "tachyon:openai",
@@ -736,7 +736,7 @@
       "source": "Dushnilin/tachyon-lists",
       "source_name": "Tachyon Lists",
       "default_on": false,
-      "count": 22
+      "count": 23
     },
     {
       "id": "tachyon:anthropic",
@@ -2146,7 +2146,7 @@
       "source": "Dushnilin/tachyon-lists",
       "source_name": "Tachyon Lists",
       "default_on": false,
-      "count": 3564,
+      "count": 3552,
       "same_as_ip": [
         "tachyon:doh_dot_dns"
       ]
@@ -2308,7 +2308,20 @@
       "source": "Dushnilin/tachyon-lists",
       "source_name": "Tachyon Lists",
       "default_on": false,
-      "count": 237477
+      "count": 236807
+    },
+    {
+      "id": "tachyon:ads_hagezi_ultimate",
+      "kind": "domains",
+      "name_ru": "Реклама и трекеры (Hagezi Multi ULTIMATE)",
+      "file": "tachyon/domains/ads_hagezi_ultimate.srs.lst",
+      "format": "srs",
+      "url": "https://raw.githubusercontent.com/Dushnilin/tachyon-lists/main/release/sing-box/ads_hagezi_ultimate.srs",
+      "tag": "main",
+      "source": "Dushnilin/tachyon-lists",
+      "source_name": "Tachyon Lists",
+      "default_on": false,
+      "count": 276219
     },
     {
       "id": "tachyon:android_ads_block",
@@ -2321,7 +2334,7 @@
       "source": "Dushnilin/tachyon-lists",
       "source_name": "Tachyon Lists",
       "default_on": false,
-      "count": 246840
+      "count": 247225
     },
     {
       "id": "tachyon:win_spy",
@@ -2360,7 +2373,7 @@
       "source": "Dushnilin/tachyon-lists",
       "source_name": "Tachyon Lists",
       "default_on": false,
-      "count": 118520
+      "count": 120811
     },
     {
       "id": "tachyon:phishing_malware_block",
@@ -2373,7 +2386,7 @@
       "source": "Dushnilin/tachyon-lists",
       "source_name": "Tachyon Lists",
       "default_on": false,
-      "count": 125952
+      "count": 126388
     },
     {
       "id": "tachyon:telemetry_mobile_block",
@@ -2399,7 +2412,7 @@
       "source": "Dushnilin/tachyon-lists",
       "source_name": "Tachyon Lists",
       "default_on": false,
-      "count": 91239
+      "count": 91484
     },
     {
       "id": "tachyon:oisd_big",
@@ -2412,7 +2425,7 @@
       "source": "Dushnilin/tachyon-lists",
       "source_name": "Tachyon Lists",
       "default_on": false,
-      "count": 217246
+      "count": 218858
     },
     {
       "id": "svc_tachyon_google_meet",
