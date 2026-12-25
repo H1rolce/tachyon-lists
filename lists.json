@@ -1,6 +1,6 @@
 {
-  "version": "2026-12-24_10-25",
-  "generated_at": "2026-12-24T10:25:14Z",
+  "version": "2026-12-25_10-35",
+  "generated_at": "2026-12-25T10:35:20Z",
   "base_url": "https://raw.githubusercontent.com/H1rolce/tachyon-lists/main/lists",
   "categories": [
     {
@@ -500,7 +500,7 @@
       "source": "Dushnilin/tachyon-lists",
       "source_name": "Tachyon Lists",
       "default_on": false,
-      "count": 1738897,
+      "count": 1763085,
       "same_as_ip": [
         "tachyon:ru_blocked_all"
       ]
@@ -561,7 +561,7 @@
       "source": "Dushnilin/tachyon-lists",
       "source_name": "Tachyon Lists",
       "default_on": false,
-      "count": 1445
+      "count": 1443
     },
     {
       "id": "tachyon:belarus_inside",
@@ -616,7 +616,7 @@
       "source": "Dushnilin/tachyon-lists",
       "source_name": "Tachyon Lists",
       "default_on": false,
-      "count": 872,
+      "count": 873,
       "same_as_ip": [
         "tachyon:ru_domains"
       ]
@@ -658,7 +658,7 @@
       "source": "Dushnilin/tachyon-lists",
       "source_name": "Tachyon Lists",
       "default_on": false,
-      "count": 99
+      "count": 98
     },
     {
       "id": "tachyon:consoles_cdn",
@@ -723,7 +723,7 @@
       "source": "Dushnilin/tachyon-lists",
       "source_name": "Tachyon Lists",
       "default_on": false,
-      "count": 474
+      "count": 476
     },
     {
       "id": "tachyon:openai",
@@ -762,7 +762,7 @@
       "source": "Dushnilin/tachyon-lists",
       "source_name": "Tachyon Lists",
       "default_on": false,
-      "count": 65
+      "count": 67
     },
     {
       "id": "tachyon:xai",
@@ -1271,7 +1271,7 @@
       "source": "Dushnilin/tachyon-lists",
       "source_name": "Tachyon Lists",
       "default_on": false,
-      "count": 12
+      "count": 13
     },
     {
       "id": "svc_tachyon_zoom_teams",
@@ -1831,7 +1831,7 @@
       "source": "Dushnilin/tachyon-lists",
       "source_name": "Tachyon Lists",
       "default_on": false,
-      "count": 640
+      "count": 639
     },
     {
       "id": "tachyon:google_play",
@@ -1948,7 +1948,7 @@
       "source": "Dushnilin/tachyon-lists",
       "source_name": "Tachyon Lists",
       "default_on": false,
-      "count": 79
+      "count": 81
     },
     {
       "id": "tachyon:google_services",
@@ -1961,7 +1961,7 @@
       "source": "Dushnilin/tachyon-lists",
       "source_name": "Tachyon Lists",
       "default_on": false,
-      "count": 826
+      "count": 812
     },
     {
       "id": "tachyon:captcha_auth",
@@ -2000,7 +2000,7 @@
       "source": "Dushnilin/tachyon-lists",
       "source_name": "Tachyon Lists",
       "default_on": false,
-      "count": 94
+      "count": 91
     },
     {
       "id": "tachyon:gamedev_3d",
@@ -2146,7 +2146,7 @@
       "source": "Dushnilin/tachyon-lists",
       "source_name": "Tachyon Lists",
       "default_on": false,
-      "count": 3576,
+      "count": 3572,
       "same_as_ip": [
         "tachyon:doh_dot_dns"
       ]
@@ -2162,7 +2162,7 @@
       "source": "Dushnilin/tachyon-lists",
       "source_name": "Tachyon Lists",
       "default_on": false,
-      "count": 299
+      "count": 300
     },
     {
       "id": "tachyon:paypal_fintech",
@@ -2308,7 +2308,7 @@
       "source": "Dushnilin/tachyon-lists",
       "source_name": "Tachyon Lists",
       "default_on": false,
-      "count": 239967
+      "count": 240943
     },
     {
       "id": "tachyon:ads_hagezi_ultimate",
@@ -2321,7 +2321,7 @@
       "source": "Dushnilin/tachyon-lists",
       "source_name": "Tachyon Lists",
       "default_on": false,
-      "count": 293632
+      "count": 295237
     },
     {
       "id": "tachyon:android_ads_block",
@@ -2334,7 +2334,7 @@
       "source": "Dushnilin/tachyon-lists",
       "source_name": "Tachyon Lists",
       "default_on": false,
-      "count": 250204
+      "count": 250576
     },
     {
       "id": "tachyon:win_spy",
@@ -2373,7 +2373,7 @@
       "source": "Dushnilin/tachyon-lists",
       "source_name": "Tachyon Lists",
       "default_on": false,
-      "count": 115737
+      "count": 121703
     },
     {
       "id": "tachyon:phishing_malware_block",
@@ -2386,7 +2386,7 @@
       "source": "Dushnilin/tachyon-lists",
       "source_name": "Tachyon Lists",
       "default_on": false,
-      "count": 124970
+      "count": 124882
     },
     {
       "id": "tachyon:telemetry_mobile_block",
@@ -2412,7 +2412,7 @@
       "source": "Dushnilin/tachyon-lists",
       "source_name": "Tachyon Lists",
       "default_on": false,
-      "count": 103285
+      "count": 103995
     },
     {
       "id": "tachyon:oisd_big",
@@ -2425,7 +2425,7 @@
       "source": "Dushnilin/tachyon-lists",
       "source_name": "Tachyon Lists",
       "default_on": false,
-      "count": 218052
+      "count": 218001
     },
     {
       "id": "svc_tachyon_google_meet",
@@ -2454,7 +2454,7 @@
       "source": "Dushnilin/tachyon-lists",
       "source_name": "Tachyon Lists",
       "default_on": false,
-      "count": 872
+      "count": 873
     }
   ]
 }
